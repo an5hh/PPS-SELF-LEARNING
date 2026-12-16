@@ -5,7 +5,7 @@ PPS Self-Learning Assignment
 - Roll Number/ PRN : 72
 - Department:CSE
 - Academic Year: 2026-2027
-- Repository Link: https://github.com/an5hh/PPS-SELF-LEARNING
+- Repository Link: https://github.com/an5hh/PPS-SELF-LEARNING/blob/main/README.md
 
 #PROGRAMS
 - assignments1_a.c- Syntax errors correction
